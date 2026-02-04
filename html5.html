@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home</title>
+        <meta charset="utf-8">
+        <meta name="Home description" content="Home">
+        <meta name="keywwords" content="Home HTML CSS Turtorial Hướng dẫn">
+        <meta name="author" content="Phong">
+        <meta name="viewport" content="witdh=witdh-device, initia-scale=1.0">
+        <meta http-equiv="refresh" content="">
+
+    </head>
+    <body>
+        <h1>Hello!</h1>
+        
+        <iframe witdh="100%" src="https://truyenqqno.com/lich-su.html"></iframe>
+        
+        <iframe src="html4.html"></iframe>
+        <hr>
+
+        <button onclick="changeText()" border: 10px; background-color: lightgrey;">
+            Click now
+        </button>
+        <button onclick="changeText2()">
+            Click after
+        </button>
+        <h1 id="hlid">Hello Again</h1>
+        <script>
+            changeText = () => {
+                document.getElementById("hlid").innerHTML = "Goodbye";
+            }
+            changeText2 = () => {
+                document.getElementById("hlid").innerHTML = "Hello Again";
+            }
+        </script>
+    </body>
+</html>
